@@ -72,7 +72,7 @@ bool devicefx_build_text_payload(
 
     int onboarding_method = (int)mode;
     if(mode == DeviceFxModeCloud && (!detail || !detail[0])) onboarding_method = 2;
-    char method[3];
+    char method[12];
     snprintf(method, sizeof(method), "%d", onboarding_method);
     if(!append_text(output, output_size, &offset, method)) return false;
 
