@@ -1,0 +1,9 @@
+App(
+    appid="devicefx_nfc",
+    name="DeviceFX NFC",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="devicefx_nfc_app",
+    requires=["gui", "nfc"],
+    stack_size=2 * 1024,
+    fap_category="NFC",
+)
